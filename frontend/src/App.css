@@ -1,0 +1,262 @@
+.app-shell {
+  min-height: 100vh;
+}
+
+.card {
+  background: rgba(15,23,42,0.94);
+  border: 1px solid rgba(148,163,184,0.16);
+  border-radius: 24px;
+  box-shadow: 0 30px 70px rgba(15,23,42,0.25);
+  padding: 2rem;
+  color: #e2e8f0;
+}
+
+.title {
+  font-size: clamp(1.8rem, 2.6vw, 2.4rem);
+  margin-bottom: 1.5rem;
+  color: #f8fafc;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0.95rem 1.1rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease;
+  box-shadow: 0 18px 40px rgba(15,23,42,0.15);
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn.blue {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.btn.green {
+  background: #22c55e;
+  color: #fff;
+}
+
+.btn.yellow {
+  background: #f59e0b;
+  color: #fff;
+}
+
+.btn.purple {
+  background: #8b5cf6;
+  color: #fff;
+}
+
+.btn.gray {
+  background: #475569;
+  color: #fff;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+.read-the-docs {
+  color: #94a3b8;
+}
+
+.page-card {
+  width: min(100%, 1140px);
+  margin: 0 auto;
+  padding: 1.75rem;
+  background: rgba(15, 23, 42, 0.96);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 28px;
+  box-shadow: 0 28px 80px rgba(15, 23, 42, 0.2);
+}
+
+.page-title {
+  font-size: clamp(1.8rem, 2.5vw, 2.25rem);
+  margin-bottom: 1.25rem;
+  color: #f8fafc;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 20px;
+  background: rgba(15, 23, 42, 0.85);
+  padding: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.data-table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+}
+
+.data-table th,
+.data-table td {
+  padding: 0.95rem 1rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+  color: #e2e8f0;
+}
+
+.data-table th {
+  background: rgba(148, 163, 184, 0.12);
+  color: #cbd5e1;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.9rem;
+}
+
+.data-table tbody tr:hover {
+  background: rgba(148, 163, 184, 0.08);
+}
+
+.data-table tbody tr:nth-child(even) {
+  background: rgba(240, 245, 255, 0.04);
+}
+
+.data-table td.center {
+  text-align: center;
+}
+
+.data-table td.nowrap {
+  white-space: nowrap;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.badge-yes {
+  background: rgba(34, 197, 94, 0.18);
+  color: #d1fae5;
+}
+
+.badge-no {
+  background: rgba(239, 68, 68, 0.18);
+  color: #fecaca;
+}
+
+.page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  border: none;
+  border-radius: 14px;
+  padding: 0.9rem 1.25rem;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 0.2s ease, filter 0.2s ease, background 0.2s ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button.primary {
+  background: #3b82f6;
+  color: #ffffff;
+}
+
+.button.secondary {
+  background: #475569;
+  color: #ffffff;
+}
+
+.button.danger {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.button.small {
+  padding: 0.7rem 1rem;
+  font-size: 0.95rem;
+}
+
+.form-card {
+  width: min(520px, 100%);
+  margin: 0 auto;
+  padding: 2rem;
+  background: rgba(15, 23, 42, 0.96);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 24px;
+  box-shadow: 0 26px 60px rgba(15, 23, 42, 0.18);
+}
+
+.form-field {
+  margin-bottom: 1rem;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 0.55rem;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.form-input,
+.form-select {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border-radius: 14px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: #020617;
+  color: #e2e8f0;
+}
+
+.form-select {
+  appearance: none;
+}
+
+.status-text {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.alert {
+  padding: 1rem 1rem;
+  border-radius: 18px;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.alert.success {
+  background: rgba(22, 163, 74, 0.18);
+  color: #d1fae5;
+  border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.alert.error {
+  background: rgba(239, 68, 68, 0.18);
+  color: #fecaca;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
